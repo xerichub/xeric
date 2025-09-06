@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Your Key</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(45deg, #ffcccb, #fff);
+      font-family: Arial, sans-serif;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      animation: gradientAnimation 10s ease infinite;
+    }
+    .container {
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+    }
+    h1 {
+      color: #ff0000;
+      font-size: 3em;
+      margin-bottom: 0.5em;
+      animation: fadeInDown 2s forwards;
+    }
+    p {
+      font-size: 1.2em;
+      margin-bottom: 2em;
+      color: #000;
+      animation: fadeInUp 2s forwards 0.5s;
+    }
+    .box {
+      display: inline-block;
+      padding: 2em;
+      background: #1a1a1a;
+      border: 2px solid #ff0000;
+      border-radius: 10px;
+      text-align: left;
+      opacity: 0;
+      animation: fadeIn 2s forwards 1s;
+    }
+    .box h2 {
+      margin: 0 0 1em 0;
+      font-size: 1.5em;
+      color: #fff;
+    }
+    .box ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .box ul li {
+      margin-bottom: 0.5em;
+      color: #fff;
+    }
+    .box .btn {
+      display: inline-block;
+      padding: 0.5em 1em;
+      background: #ff0000;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .box .btn:hover {
+      background: #cc0000;
+    }
+    .free-label {
+      background: #ff0000;
+      padding: 0.2em 0.5em;
+      border-radius: 5px;
+      margin-bottom: 1em;
+      display: inline-block;
+      color: #fff;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes gradientAnimation {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Get Your Key</h1>
+    <p>Choose your preferred method to get your Xeric script key.</p>
+    <div class="box">
+      <span class="free-label">FREE</span>
+      <h2>Work.ink</h2>
+      <ul>
+        <li>Free with Ads</li>
+        <li>Quick Access</li>
+        <li>No Payment Required</li>
+      </ul>
+      <a href="https://workink.net/21QE/vsx5gq90" class="btn">Get Free Key</a>
+    </div>
+  </div>
+</body>
+</html>
